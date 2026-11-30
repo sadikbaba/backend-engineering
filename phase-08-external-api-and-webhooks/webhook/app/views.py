@@ -5,6 +5,7 @@ import json
 from django.http import JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_POST
+from .models import WebhookEvent
 
 WEBHOOK_SECRET = b"learning-secret"
 
@@ -59,5 +60,20 @@ def receive_webhook(request):
 
     if not isinstance(event_type, str) or not event_type.strip():
         return JsonResponse({"error": "Unsupported event type"}, status=400)
+
+    if event_type != "payment.success":
+        return JsonResponse(
+            {"error": "Unsupported event type"},
+            status=400,
+        )
+
+    webhook_event, created = WebhookEvent.objects.get_or_create(
+        payment_id=payment_id,
+        event_type=event_type,
+        defaults={"amount": amount},
+    )
+
+    if not created and webhook_event.amount != amount:
+        return JsonResponse({"error": "Conflicting payload for this event"}, status=409)
 
     return JsonResponse({"message": "Signature verified"}, status=200)
