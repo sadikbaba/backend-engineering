@@ -13,3 +13,4 @@ class OrderSerializer(serializers.ModelSerializer):
     class Meta:
         model = Order
         fields = ["id", "product", "customer_email", "status", "quantity", "created_at"]  # noqa: RUF012
+        read_only_fields = ["id", "status", "created_at"]
