@@ -34,3 +34,4 @@ htmlcov/
 .ruff_cache
 
 follow.md
+logs

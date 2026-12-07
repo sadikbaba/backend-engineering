@@ -320,8 +320,8 @@ A production-capable Python/Django backend curriculum. Not built around VTU or a
 ### Portfolio Checklist
 - [x] Phase 1 to 4 API with JWT auth, roles, and a documented OWASP-style security pass
 - [x] Phase 5 to 7 API with optimized queries, transactions, and a fixed race condition
-- [ ] Phase 8 external API integration plus a signed webhook receiver
-- [ ] Phase 9 Redis caching plus a Celery background job
+- [x] Phase 8 external API integration plus a signed webhook receiver
+- [x] Phase 9 Redis caching plus a Celery background job
 - [ ] Phase 10 test suite covering auth, permissions, idempotency, and webhooks
 - [ ] Phase 11 logging, error tracking, and secrets properly externalized
 - [ ] Phase 13 dockerized, deployed project with CI running tests
@@ -338,11 +338,11 @@ A production-capable Python/Django backend curriculum. Not built around VTU or a
 ### Interview Preparation Checklist
 - [x] Can explain JWT access vs refresh tokens
 - [x] Can explain a real race condition you fixed and how locking solved it
-- [ ] Can explain idempotency and why it matters for money-moving endpoints
-- [ ] Can explain how you would design and verify a webhook receiver
-- [ ] Can explain when to use caching vs a background job
-- [ ] Can explain a Django app boundary decision you made
-- [ ] Can walk through your Docker/deployment setup end to end
+- [x] Can explain idempotency and why it matters for money-moving endpoints
+- [x] Can explain how you would design and verify a webhook receiver
+- [x] Can explain when to use caching vs a background job
+- [x] Can explain a Django app boundary decision you made
+- [x] Can walk through your Docker/deployment setup end to end
 
 ### Common Interview Questions
 - How do you prevent a race condition when two users buy the last item in stock at the same time?

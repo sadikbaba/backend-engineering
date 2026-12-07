@@ -12,7 +12,7 @@ from .session_views import (
 from .token_views import TokenLoginView, TokenLogoutView, TokenMeView
 
 urlpatterns = [
-    path("session/login/", SessionLoginView.as_view()),
+    path("session/login/", SessionLoginView.as_view(), name="login"),
     path("session/logout/", SessionLogoutView.as_view()),
     path("session/me/", SessionMeView.as_view()),
     path("session/csrf/", SessionCsrfView.as_view()),
@@ -27,6 +27,6 @@ urlpatterns = [
     path("jwt/register/", JWTRegisterView.as_view()),
     path("jwt/logout/", JWTLogoutView.as_view()),
     # roles
-    path("roles/assign/", AssignRoleView.as_view()),
-    path("roles/remove/", RemoveRoleView.as_view()),
+    path("roles/assign/", AssignRoleView.as_view(), name="assign-role"),
+    path("roles/remove/", RemoveRoleView.as_view(), name="remove-role"),
 ]
