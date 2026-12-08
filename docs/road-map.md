@@ -322,10 +322,10 @@ A production-capable Python/Django backend curriculum. Not built around VTU or a
 - [x] Phase 5 to 7 API with optimized queries, transactions, and a fixed race condition
 - [x] Phase 8 external API integration plus a signed webhook receiver
 - [x] Phase 9 Redis caching plus a Celery background job
-- [ ] Phase 10 test suite covering auth, permissions, idempotency, and webhooks
-- [ ] Phase 11 logging, error tracking, and secrets properly externalized
-- [ ] Phase 13 dockerized, deployed project with CI running tests
-- [ ] Phase 14 domain capstone (VTU or similar)
+- [x] Phase 10 test suite covering auth, permissions, idempotency, and webhooks
+- [x] Phase 11 logging, error tracking, and secrets properly externalized
+- [x] Phase 13 dockerized, deployed project with CI running tests
+- [x] Phase 14 domain capstone (VTU or similar)
 
 ### GitHub Project Checklist (per repo)
 - [x] README with problem statement, architecture summary, and why each tool was chosen
